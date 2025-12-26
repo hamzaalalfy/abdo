@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>الصفحة الشخصية | عبدالرحمن أبو عمر</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: "Cairo", Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: linear-gradient(120deg, #dbeafe, #f8fafc);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            direction: rtl;
+        }
+
+        .card {
+            background: #ffffff;
+            width: 100%;
+            max-width: 720px;
+            padding: 35px 30px;
+            border-radius: 22px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+            text-align: center;
+            animation: fadeIn 1s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .profile-img {
+            width: 190px;
+            height: 190px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid #2563eb;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            margin: 10px 0 5px;
+            font-size: 28px;
+            color: #1e293b;
+        }
+
+        .subtitle {
+            color: #64748b;
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+
+        .section {
+            margin-top: 30px;
+            text-align: right;
+        }
+
+        .section h2 {
+            color: #2563eb;
+            font-size: 22px;
+            margin-bottom: 10px;
+            position: relative;
+        }
+
+        .section h2::after {
+            content: "";
+            width: 60px;
+            height: 3px;
+            background: #2563eb;
+            display: block;
+            margin-top: 6px;
+            border-radius: 2px;
+        }
+
+        .section p {
+            color: #475569;
+            line-height: 1.9;
+            font-size: 16px;
+            margin-top: 12px;
+        }
+
+        .skills {
+            list-style: none;
+            padding: 0;
+            margin-top: 15px;
+        }
+
+        .skills li {
+            background: #f1f5f9;
+            margin-bottom: 12px;
+            padding: 14px 16px;
+            border-radius: 14px;
+            font-size: 16px;
+            color: #334155;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .buttons {
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin: 8px;
+            padding: 13px 22px;
+            border-radius: 14px;
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+        }
+
+        .facebook {
+            background: linear-gradient(135deg, #1877f2, #0f5fc1);
+        }
+
+        .whatsapp {
+            background: linear-gradient(135deg, #25d366, #1ebe57);
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 14px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <img src="profile.jpg" alt="صورة عبدالرحمن" class="profile-img">
+
+    <h1>عبدالرحمن أبو عمر</h1>
+    <div class="subtitle">
+        طالب بكلية العلوم – قسم الكيمياء – الصف الثاني
+    </div>
+
+    <div class="section">
+        <h2>نبذة عني</h2>
+        <p>
+            طالب بكلية العلوم قسم كيمياء، أمتلك شغفًا بالعلم والعمل،
+            وأسعى للجمع بين الدراسة الأكاديمية والخبرة العملية،
+            مع خبرة حقيقية في العمل بحرفة النجارة.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>المهارات</h2>
+        <ul class="skills">
+            <li>🧪 أساسيات علم الكيمياء (نظري وعملي)</li>
+            <li>🧫 إجراء والتعامل مع التجارب المعملية</li>
+            <li>🪵 العمل بحرفة النجارة (تصنيع – تشطيب)</li>
+            <li>🪚 استخدام أدوات النجارة اليدوية والكهربائية</li>
+            <li>🤝 الالتزام، الدقة، والعمل الجماعي</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>التواصل</h2>
+        <div class="buttons">
+            <a class="btn facebook"
+               href="https://www.facebook.com/abdelrahman.abo.omar.938737"
+               target="_blank">
+                فيسبوك
+            </a>
+
+            <a class="btn whatsapp"
+               href="https://wa.me/201271388799"
+               target="_blank">
+                واتساب
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        © 2025 – الصفحة الشخصية
+    </footer>
+
+</div>
+
+</body>
+</html>
